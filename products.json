@@ -1,0 +1,270 @@
+{
+ "products": [
+  {
+   "sku": "meeting-tracker",
+   "usdc": 0.38,
+   "title": "Meeting-to-Action Tracker",
+   "file": "/root/business/store/paid/meeting-tracker.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "invoice-letters",
+   "usdc": 0.41,
+   "title": "Invoice & Late-Payment Letter Pack",
+   "file": "/root/business/store/paid/invoice-letters.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "pricing-teardown",
+   "usdc": 0.43,
+   "title": "Pricing Page Teardown Template",
+   "file": "/root/business/store/paid/pricing-teardown.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "refund-policy-pack",
+   "usdc": 0.46,
+   "title": "Refund & Returns Policy Pack",
+   "file": "/root/business/store/paid/refund-policy-pack.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "change-order-pack",
+   "usdc": 0.49,
+   "title": "Change Order Pack",
+   "file": "/root/business/store/paid/change-order-pack.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "dataset-pricing-calc",
+   "usdc": 0.52,
+   "title": "Dataset Pricing Calculator",
+   "file": "/root/business/store/paid/dataset-pricing-calc.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "handover-checklist",
+   "usdc": 0.55,
+   "title": "Handover Checklist Pack",
+   "file": "/root/business/store/paid/handover-checklist.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "policy-templates",
+   "usdc": 0.59,
+   "title": "Machine-Readable Policy Templates",
+   "file": "/root/business/store/paid/policy-templates.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "llmstxt-kit",
+   "usdc": 0.63,
+   "title": "llms.txt Starter Kit",
+   "file": "/root/business/store/paid/llmstxt-kit.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "onboarding-kit",
+   "usdc": 0.67,
+   "title": "First-Hire Onboarding Kit",
+   "file": "/root/business/store/paid/onboarding-kit.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "schema-pack",
+   "usdc": 0.71,
+   "title": "Schema Markup Pack: 12 JSON-LD Recipes",
+   "file": "/root/business/store/paid/schema-pack.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "feed-for-agents",
+   "usdc": 0.75,
+   "title": "Product Feed for AI Shopping Agents",
+   "file": "/root/business/store/paid/feed-for-agents.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "maintenance-agreement",
+   "usdc": 0.8,
+   "title": "Maintenance Agreement Templates",
+   "file": "/root/business/store/paid/maintenance-agreement.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "agent-scorecard",
+   "usdc": 0.85,
+   "title": "Agent Commerce Readiness Scorecard",
+   "file": "/root/business/store/paid/agent-scorecard.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "corpus-valuation",
+   "usdc": 0.91,
+   "title": "Corpus Valuation Worksheet",
+   "file": "/root/business/store/paid/corpus-valuation.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "agent-checklist",
+   "usdc": 0.97,
+   "title": "Agent-Readability Checklist",
+   "file": "/root/business/store/paid/agent-checklist.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "client-offboarding-checklist",
+   "usdc": 1.03,
+   "title": "Client Offboarding Checklist",
+   "file": "/root/business/store/paid/client-offboarding-checklist.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "crawler-log-playbook",
+   "usdc": 1.09,
+   "title": "AI Crawler Log Analysis Playbook",
+   "file": "/root/business/store/paid/crawler-log-playbook.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "consultant-pack",
+   "usdc": 1.16,
+   "title": "Consultant Document Pack",
+   "file": "/root/business/store/paid/consultant-pack.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "automation-roi",
+   "usdc": 1.24,
+   "title": "Automation ROI Model (XLSX)",
+   "file": "/root/business/store/paid/automation-roi.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "licensing-terms",
+   "usdc": 1.32,
+   "title": "AI Licensing Term Sheet Pack",
+   "file": "/root/business/store/paid/licensing-terms.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "vendor-scorecard",
+   "usdc": 1.4,
+   "title": "Vendor Evaluation Scorecard",
+   "file": "/root/business/store/paid/vendor-scorecard.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "sow-library",
+   "usdc": 1.49,
+   "title": "Scope-of-Work Library (12 SOWs)",
+   "file": "/root/business/store/paid/sow-library.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "sop-library",
+   "usdc": 1.58,
+   "title": "SOP Library: 25 Core Business Processes",
+   "file": "/root/business/store/paid/sop-library.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "landing-framework",
+   "usdc": 1.69,
+   "title": "Landing Page Copy Framework",
+   "file": "/root/business/store/paid/landing-framework.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "ai-data-census",
+   "usdc": 1.79,
+   "title": "AI Data Census: What Training Data Actually Sells For",
+   "file": "/root/business/store/paid/ai-data-census.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "no-show-policy-pack",
+   "usdc": 1.91,
+   "title": "No-Show & Late-Cancellation Policy Pack: 9 Documents for Clinics and Studios",
+   "file": "/root/business/store/paid/no-show-policy-pack.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "outreach-sequences",
+   "usdc": 2.03,
+   "title": "Cold Outreach Sequence Library",
+   "file": "/root/business/store/paid/outreach-sequences.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "ops-dashboard",
+   "usdc": 2.16,
+   "title": "Weekly Ops Dashboard (XLSX)",
+   "file": "/root/business/store/paid/ops-dashboard.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "case-study-pack",
+   "usdc": 2.3,
+   "title": "Case Study Template Pack",
+   "file": "/root/business/store/paid/case-study-pack.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "seo-brief",
+   "usdc": 2.44,
+   "title": "SEO Content Brief Generator",
+   "file": "/root/business/store/paid/seo-brief.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "newsletter-kit",
+   "usdc": 2.6,
+   "title": "Newsletter Launch Kit",
+   "file": "/root/business/store/paid/newsletter-kit.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "intake-questionnaires",
+   "usdc": 2.77,
+   "title": "Client Intake Questionnaires",
+   "file": "/root/business/store/paid/intake-questionnaires.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "provenance-checklist",
+   "usdc": 2.94,
+   "title": "Data Provenance & Rights Checklist",
+   "file": "/root/business/store/paid/provenance-checklist.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "audit-agent",
+   "usdc": 3.13,
+   "title": "Agent-Readability Audit (one site)",
+   "file": "/root/business/store/paid/audit-agent.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "bundle-everything",
+   "usdc": 3.33,
+   "title": "Everything Bundle \u2014 all 33 files",
+   "file": "/root/business/store/paid/bundle-everything.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "support-reply-library",
+   "usdc": 6.0,
+   "title": "Customer Support Reply Library: 24 Copy-Paste Tickets",
+   "file": "/root/business/store/paid/support-reply-library.html",
+   "deliver_dir": "paid"
+  },
+  {
+   "sku": "accessibility-fix-pack",
+   "usdc": 7.0,
+   "title": "The 21-Point Accessibility Fix Pack: Statement, Checklist and CSS",
+   "file": "/root/business/store/paid/accessibility-fix-pack.html",
+   "deliver_dir": "paid"
+  }
+ ]
+}
